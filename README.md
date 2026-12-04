@@ -19,13 +19,13 @@ If Windows marks the extracted application as blocked:
 
 If the **Unblock** option is not present, Windows has not marked that file as blocked.
 
-## Kyros 1.2.0 portable for Windows x64
+## Kyros 1.2.1 portable for Windows x64
 
-Kyros 1.2.0 adds custom IRC endpoints, optional tray and direct-message notifications, per-room provider presence, and expanded Lua scripting and IRCv3 support. See the [changelog](RELEASE_NOTES.md), [wiki](https://github.com/Tewl-hs/Kyros/wiki), and [source repository](https://github.com/Tewl-hs/Kyros-Source).
+Kyros 1.2.1 detects stalled IRC connections by probing the server and closing the connection if the server fails to reply. See the [changelog](RELEASE_NOTES.md), [wiki](https://github.com/Tewl-hs/Kyros/wiki), and [source repository](https://github.com/Tewl-hs/Kyros-Source).
 
 ## Quick start
 
-1. Download the portable ZIP and its SHA-256 checksum from the [Kyros 1.2.0 release](https://github.com/Tewl-hs/Kyros/releases/tag/v1.2.0). Compare the checksum with the output of `Get-FileHash .\Kyros-v1.2.0-portable-win-x64.zip -Algorithm SHA256`.
+1. Download the portable ZIP and its SHA-256 checksum from the [Kyros 1.2.1 release](https://github.com/Tewl-hs/Kyros/releases/tag/v1.2.1). Compare the checksum with the output of `Get-FileHash .\Kyros-v1.2.1-portable-win-x64.zip -Algorithm SHA256`.
 2. Extract the complete release folder. Do not run the executable from inside the ZIP.
 3. Start `Kyros.exe`.
 4. Open Settings and review the Connection and Identity tabs.

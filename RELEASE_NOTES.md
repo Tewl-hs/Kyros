@@ -1,3 +1,13 @@
+# Kyros 1.2.1 Release Notes
+
+Portable release prepared December 4, 2026.
+
+### Fixed
+
+- The built-in IRC connection sends `PING :TIMEOUT` after 90 seconds without a server `PING`. If the connection is still open and the server has not returned a matching `PONG` within 60 seconds, Kyros closes the connection and follows the existing auto-reconnect setting.
+
+---
+
 # Kyros 1.2.0 Release Notes
 
 Portable release prepared November 27, 2026.

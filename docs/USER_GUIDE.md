@@ -12,6 +12,8 @@ Open Settings and configure:
 
 Use the plug button to connect or disconnect. While a connection is pending, the action changes to **Cancel connection**. Errors such as an unknown hostname, refused connection, unreachable server, TLS failure, timeout, or lost connection appear in the server transcript.
 
+On a built-in IRC connection, Kyros sends `PING :TIMEOUT` after 90 seconds without a server `PING`. If the server does not return a matching `PONG` within 60 seconds, Kyros closes the connection. If Auto Reconnect is enabled, Kyros attempts to reconnect.
+
 When **Automatically reconnect** is enabled in Connection settings, an unexpected connection loss is retried after five seconds. Kyros makes up to five reconnect attempts, then stops and reports that it has given up. A manual disconnect or cancelled connection is never retried. After a successful reconnect, channel tabs that were still open are joined again automatically.
 
 ## Conversations
