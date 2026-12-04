@@ -19,6 +19,14 @@ If Windows marks the extracted application as blocked:
 
 If the **Unblock** option is not present, Windows has not marked that file as blocked.
 
+## Windows 11 Smart App Control
+
+If Windows says **Smart App Control has blocked part of this app**, open **Windows Security > App & browser control > Smart App Control settings**. When Smart App Control is **On**, it can block the unsigned Kyros portable release. The **Unblock** option in file properties only clears the downloaded-file marker. Smart App Control has no per-app exception.
+
+If Smart App Control blocks your copy of Kyros and you choose to run it, first download it from the [official Kyros GitHub release page](https://github.com/Tewl-hs/Kyros/releases/latest) and verify the ZIP against the published SHA-256 checksum. Then select **Off** in **Smart App Control settings** and launch the extracted `Kyros.exe` again. Turning Smart App Control off disables its protection for all apps on that PC. Recent Windows updates allow you to turn it back on from Windows Security. Older builds may require a Windows reset or reinstall to re-enable it.
+
+See [Microsoft's Smart App Control FAQ](https://support.microsoft.com/en-gb/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions).
+
 ## Kyros 1.2.1 portable for Windows x64
 
 Kyros 1.2.1 detects stalled IRC connections by probing the server and closing the connection if the server fails to reply. See the [changelog](RELEASE_NOTES.md), [wiki](https://github.com/Tewl-hs/Kyros/wiki), and [source repository](https://github.com/Tewl-hs/Kyros-Source).
