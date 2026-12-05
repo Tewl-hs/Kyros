@@ -1,3 +1,21 @@
+# Kyros 1.2.2 Release Notes
+
+Portable release prepared December 5, 2026.
+
+### Added
+
+- The Connection tab in Options lists saved TLS certificate approvals by server and provider. Select a server and click Forget to remove its saved approvals immediately.
+
+- In the Lua Script Editor, `Ctrl+F` opens Find in the top-right corner and `Ctrl+H` expands Replace in the same panel. Search supports match-case and whole-word options, wraparound navigation, and a single undo step for Replace All.
+- `Ctrl+G` opens Go to Line. Enter a line number and press Enter to move the caret to the start of that line.
+- Lua syntax highlighting covers keywords, numbers, strings, and comments. The editor also adds line numbers, automatic indentation, four-space tabs, and `Ctrl+S` to save.
+
+### Fixed
+
+- Automatic IRC reconnects reuse a one-time TLS certificate approval only for the same server, port, and certificate. Manual connections ask again when TLS validation fails and there is no matching saved approval.
+
+---
+
 # Kyros 1.2.1 Release Notes
 
 Portable release prepared December 4, 2026.
